@@ -1,13 +1,10 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
-
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
-}
+import { Link } from "react-router";
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <main style={{ padding: "1rem" }}>
+      <h1>React Router v7 Counter App</h1>
+      <Link to="/counter">Open Counter</Link>
+    </main>
+  );
 }
